@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -107,24 +107,24 @@
   <div class="breadcrumbs"><a href="../../../index.html">bluetooth</a><span class="delimiter">/</span><a href="../index.html">pl.efento.mobile.bluetooth.exception</a><span class="delimiter">/</span><span class="current">DeviceDisconnectedException</span></div>
   <div class="cover ">
     <h1 class="cover"><span>Device</span><wbr></wbr><span>Disconnected</span><wbr></wbr><span><span>Exception</span></span></h1>
-    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">DeviceDisconnectedException</a> : <a href="../-bluetooth-connection-exception/index.html">BluetoothConnectionException</a></div><p class="paragraph">Thrown to indicate connection to bluetooth device was terminated.</p></div></div>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">DeviceDisconnectedException</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">message<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>reason<span class="token operator">: </span><a href="../../pl.efento.mobile.bluetooth.model/-disconnect-reason/index.html">DisconnectReason</a></span></span><span class="token punctuation">)</span> : <a href="../-bluetooth-connection-exception/index.html">BluetoothConnectionException</a></div><p class="paragraph">Thrown when there is no connection to the device: it has ended, or none was up when the call started. Reconnect with <a href="../../pl.efento.mobile.bluetooth.api/-connection/connect.html">Connection.connect</a> to carry on.</p><p class="paragraph">The message says why the operation failed.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
     <div class="tabs-section-body">
       <div data-togglable="CONSTRUCTOR">
         <h2 class="tableheader">Constructors</h2>
-        <div class="table"><a data-name="1064984709%2FConstructors%2F-1510994457" anchor-label="DeviceDisconnectedException" id="1064984709%2FConstructors%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
+        <div class="table"><a data-name="594270568%2FConstructors%2F-1510994457" anchor-label="DeviceDisconnectedException" id="594270568%2FConstructors%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
           <div class="table-row table-row_content" data-togglable="CONSTRUCTOR" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
                   <div><a href="-device-disconnected-exception.html"><span>Device</span><wbr></wbr><span>Disconnected</span><wbr></wbr><span><span>Exception</span></span></a></div>
-<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1064984709%2FConstructors%2F-1510994457"></span>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="594270568%2FConstructors%2F-1510994457"></span>
                     <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">message<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">reason<span class="token operator">: </span><a href="../../pl.efento.mobile.bluetooth.model/-disconnect-reason/index.html">DisconnectReason</a></span></span><span class="token punctuation">)</span></div></div></div>
                 </div>
               </div>
             </div>
@@ -159,6 +159,21 @@
               <div>
                 <div class="title">
                   <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">open </span><span class="token keyword">val </span><a href="../-invalid-gateway-password-exception/index.html#1824300659%2FProperties%2F-1510994457">message</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-742159437%2FProperties%2F-1510994457" anchor-label="reason" id="-742159437%2FProperties%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="reason.html"><span><span>reason</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-742159437%2FProperties%2F-1510994457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="reason.html">reason</a><span class="token operator">: </span><a href="../../pl.efento.mobile.bluetooth.model/-disconnect-reason/index.html">DisconnectReason</a></div><div class="brief "><p class="paragraph">why the last connection ended; <a href="../../pl.efento.mobile.bluetooth.model/-disconnect-reason/-unknown/index.html">DisconnectReason.Unknown</a> with a <code class="lang-kotlin">null</code> status when the platform gives no code, or when no connection has ended yet (before the first connect, while one runs, or when the platform refused it at once).</p></div></div></div>
                 </div>
               </div>
             </div>

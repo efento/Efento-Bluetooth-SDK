@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -108,7 +108,7 @@
   <div class="cover ">
     <h1 class="cover"><span><span>value</span></span></h1>
   </div>
-  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">val </span><a href="value.html">value</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><p class="paragraph">Value of the measurement.</p></div></div>
+  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">val </span><a href="value.html">value</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><p class="paragraph">Value of the measurement. When <a href="../-measurement/is-valid.html">isValid</a> is <code class="lang-kotlin">false</code>, it usually holds the raw device code behind <a href="../-measurement/status.html">status</a>, not a measured value. Accumulated counters and carbon dioxide differ: with <a href="../-measurement/-status/-n-o-t_-c-a-l-i-b-r-a-t-e-d/index.html">Status.NOT_CALIBRATED</a>, and for counters also with <a href="../-measurement/-status/-e-r-r-o-r/index.html">Status.ERROR</a>, the value can be the measurement, only possibly understated or less accurate. It can also be the raw device code, as for the other types, and the status cannot tell the two apart. For a bundle, the value is its list of measurements, each with its own status.</p></div></div>
 </div>
     <div class="footer">
         <div class="footer--container">

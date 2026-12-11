@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -107,7 +107,7 @@
   <div class="breadcrumbs"><a href="../../../../index.html">bluetooth</a><span class="delimiter">/</span><a href="../../index.html">pl.efento.mobile.bluetooth.model.sensor.calibration</a><span class="delimiter">/</span><a href="../index.html">CalibrationParameters</a><span class="delimiter">/</span><span class="current">SenseairSunrise</span></div>
   <div class="cover ">
     <h1 class="cover"><span>Senseair</span><wbr></wbr><span><span>Sunrise</span></span></h1>
-    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="index.html">SenseairSunrise</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>abcPeriod<span class="token operator">: </span><a href="-a-b-c-period/index.html">CalibrationParameters.SenseairSunrise.ABCPeriod</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>samplesCount<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span> : <a href="../index.html">CalibrationParameters</a></div><p class="paragraph">Represents calibration parameters for a <a href="../../../pl.efento.mobile.bluetooth.model.sensor/-sensor-model/-s-e-n-s-e-a-i-r_-s-u-n-r-i-s-e/index.html">SensorModel.SENSEAIR_SUNRISE</a> carbon dioxide sensor.</p></div></div>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="index.html">SenseairSunrise</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>abcPeriod<span class="token operator">: </span><a href="-a-b-c-period/index.html">CalibrationParameters.SenseairSunrise.ABCPeriod</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>samplesCount<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span> : <a href="../index.html">CalibrationParameters</a></div><p class="paragraph">Calibration parameters for a <a href="../../../pl.efento.mobile.bluetooth.model.sensor/-sensor-model/-s-e-n-s-e-a-i-r_-s-u-n-r-i-s-e/index.html">SensorModel.SENSEAIR_SUNRISE</a> carbon dioxide sensor.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
@@ -143,7 +143,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">sealed </span><span class="token keyword">interface </span><a href="-a-b-c-period/index.html">ABCPeriod</a></div><div class="brief "><p class="paragraph">Defines the time interval (in hours) over which the sensor tracks the lowest stable CO2 reading to automatically recalibrate itself to a fresh air baseline (typically 400 ppm). Adjusting this helps the sensor adapt to different environments, ensuring it successfully catches periods of low occupancy and good ventilation.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">sealed </span><span class="token keyword">interface </span><a href="-a-b-c-period/index.html">ABCPeriod</a></div><div class="brief "><p class="paragraph">Automatic baseline correction (ABC) period, in hours. Over this period the sensor tracks its lowest stable CO2 reading and recalibrates itself to a fresh air baseline (typically 400 ppm). Adjust it to the environment, so the sensor catches periods of low occupancy and good ventilation.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -162,7 +162,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="abc-period.html">abcPeriod</a><span class="token operator">: </span><a href="-a-b-c-period/index.html">CalibrationParameters.SenseairSunrise.ABCPeriod</a></div><div class="brief "><p class="paragraph">Defines the time interval for automatic recalibration to a fresh air baseline .</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="abc-period.html">abcPeriod</a><span class="token operator">: </span><a href="-a-b-c-period/index.html">CalibrationParameters.SenseairSunrise.ABCPeriod</a></div><div class="brief "><p class="paragraph">How often the sensor recalibrates itself to a fresh air baseline.</p></div></div></div>
                 </div>
               </div>
             </div>

@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -124,7 +124,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="../code.html">code</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">code used to identify a sensor</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="../code.html">code</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">the model's code, as the device and Efento Cloud identify it</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -139,7 +139,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="../is-calibration-procedure-supported.html">isCalibrationProcedureSupported</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">true if sensor supports calibration procedure</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="../is-calibration-procedure-supported.html">isCalibrationProcedureSupported</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><code class="lang-kotlin">true</code> if <a href="../../../pl.efento.mobile.bluetooth.api/-sensor-commands/calibrate.html">SensorCommands.calibrate</a> and <a href="../../../pl.efento.mobile.bluetooth.api/-sensor-legacy-commands/calibrate.html">SensorLegacyCommands.calibrate</a> can run a calibration procedure for the sensor</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -154,7 +154,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="../is-calibration-supported.html">isCalibrationSupported</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">true if sensor supports calibration</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="../is-calibration-supported.html">isCalibrationSupported</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><code class="lang-kotlin">true</code> if the sensor supports calibration</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -169,7 +169,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="../measurement-type.html">measurementType</a><span class="token operator">: </span><a href="../../../pl.efento.mobile.bluetooth.measurement/-measurement/-type/index.html">Measurement.Type</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">measurement type supported by sensor or <code class="lang-kotlin">null</code> if measurement type is factory configurable</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="../measurement-type.html">measurementType</a><span class="token operator">: </span><a href="../../../pl.efento.mobile.bluetooth.measurement/-measurement/-type/index.html">Measurement.Type</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">measurement type the sensor provides, or <code class="lang-kotlin">null</code> if the type is configured at the factory</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -178,13 +178,13 @@
           <div class="table-row table-row_content" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
-                  <div><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-server-communication-status/-i-m-e-i_-r-e-a-d_-e-r-r-o-r/index.html#-372974862%2FProperties%2F-1510994457"><span><span>name</span></span></a></div>
+                  <div><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-sim-card-status/-p-i-n_-r-e-q-u-i-r-e-d/index.html#-372974862%2FProperties%2F-1510994457"><span><span>name</span></span></a></div>
 <span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-372974862%2FProperties%2F-1510994457"></span>
                     <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">val </span><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-server-communication-status/-i-m-e-i_-r-e-a-d_-e-r-r-o-r/index.html#-372974862%2FProperties%2F-1510994457">name</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">val </span><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-sim-card-status/-p-i-n_-r-e-q-u-i-r-e-d/index.html#-372974862%2FProperties%2F-1510994457">name</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
                 </div>
               </div>
             </div>
@@ -193,13 +193,13 @@
           <div class="table-row table-row_content" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
-                  <div><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-server-communication-status/-i-m-e-i_-r-e-a-d_-e-r-r-o-r/index.html#-739389684%2FProperties%2F-1510994457"><span><span>ordinal</span></span></a></div>
+                  <div><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-sim-card-status/-p-i-n_-r-e-q-u-i-r-e-d/index.html#-739389684%2FProperties%2F-1510994457"><span><span>ordinal</span></span></a></div>
 <span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-739389684%2FProperties%2F-1510994457"></span>
                     <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">val </span><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-server-communication-status/-i-m-e-i_-r-e-a-d_-e-r-r-o-r/index.html#-739389684%2FProperties%2F-1510994457">ordinal</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">val </span><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-sim-card-status/-p-i-n_-r-e-q-u-i-r-e-d/index.html#-739389684%2FProperties%2F-1510994457">ordinal</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div></div></div>
                 </div>
               </div>
             </div>

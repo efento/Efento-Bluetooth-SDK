@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -107,7 +107,7 @@
   <div class="breadcrumbs"><a href="../../../../index.html">bluetooth</a><span class="delimiter">/</span><a href="../../index.html">pl.efento.mobile.bluetooth.measurement</a><span class="delimiter">/</span><a href="../index.html">Measurement</a><span class="delimiter">/</span><span class="current">Status</span></div>
   <div class="cover ">
     <h1 class="cover"><span><span>Status</span></span></h1>
-    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">enum </span><a href="index.html">Status</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="index.html">Measurement.Status</a><span class="token operator">&gt; </span></div><p class="paragraph">Status of measurement.</p></div></div>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="index.html">Status</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="index.html">Measurement.Status</a><span class="token operator">&gt; </span></div><p class="paragraph">Status of a measurement.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button><button class="section-tab" data-togglable="ENTRY">Entries</button></div>
@@ -124,7 +124,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-v-a-l-i-d/index.html">VALID</a></div></div><div class="brief "><p class="paragraph">Measurement value is valid</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-v-a-l-i-d/index.html">VALID</a></div></div><div class="brief "><p class="paragraph">The value is valid.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -139,7 +139,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-e-r-r-o-r/index.html">ERROR</a></div></div><div class="brief "><p class="paragraph">Measurement value is invalid, due to sensor hardware issue</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-e-r-r-o-r/index.html">ERROR</a></div></div><div class="brief "><p class="paragraph">The value is invalid because of a sensor hardware issue.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -154,7 +154,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-n-o_-v-a-l-u-e/index.html">NO_VALUE</a></div></div><div class="brief "><p class="paragraph">Measurement value was not saved in specified time slot.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-n-o_-v-a-l-u-e/index.html">NO_VALUE</a></div></div><div class="brief "><p class="paragraph">No value was saved in the time slot.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -169,7 +169,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-i-n-c-o-m-p-l-e-t-e/index.html">INCOMPLETE</a></div></div><div class="brief "><p class="paragraph">Measurement value is incomplete. It is used for measurements which value is calculated over a period of time that has not ended yet.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-i-n-c-o-m-p-l-e-t-e/index.html">INCOMPLETE</a></div></div><div class="brief "><p class="paragraph">The value is incomplete. Used for values calculated over a period that has not ended yet.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -184,7 +184,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-o-u-t_-o-f_-r-a-n-g-e/index.html">OUT_OF_RANGE</a></div></div><div class="brief "><p class="paragraph">Measurement value is out of sensor working range.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-o-u-t_-o-f_-r-a-n-g-e/index.html">OUT_OF_RANGE</a></div></div><div class="brief "><p class="paragraph">The value is out of the sensor's working range.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -199,7 +199,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-n-o-t_-c-a-l-i-b-r-a-t-e-d/index.html">NOT_CALIBRATED</a></div></div><div class="brief "><p class="paragraph">Measurement value is incorrect because the sensor has not been calibrated correctly. Synchronization may be required.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-n-o-t_-c-a-l-i-b-r-a-t-e-d/index.html">NOT_CALIBRATED</a></div></div><div class="brief "><p class="paragraph">The value is incorrect because the sensor has not been calibrated correctly. Synchronization may be required.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -214,7 +214,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-n-o-t_-s-t-a-b-i-l-i-z-e-d/index.html">NOT_STABILIZED</a></div></div><div class="brief "><p class="paragraph">Measurement value is incorrect because the sensor has not stabilized yet.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-n-o-t_-s-t-a-b-i-l-i-z-e-d/index.html">NOT_STABILIZED</a></div></div><div class="brief "><p class="paragraph">The value is incorrect because the sensor has not stabilized yet.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -229,7 +229,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-c-h-a-n-n-e-l_-d-i-s-a-b-l-e-d/index.html">CHANNEL_DISABLED</a></div></div><div class="brief "><p class="paragraph">Measurement channel is disabled. No measurements are collected for this channel.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><div class="block"><a href="-c-h-a-n-n-e-l_-d-i-s-a-b-l-e-d/index.html">CHANNEL_DISABLED</a></div></div><div class="brief "><p class="paragraph">The channel is disabled. No measurements are collected for it.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -237,48 +237,18 @@
         </div>
       </div>
       <div data-togglable="PROPERTY">
-        <h2 class="tableheader">Properties</h2>
-        <div class="table"><a data-name="-2053031248%2FProperties%2F-1510994457" anchor-label="entries" id="-2053031248%2FProperties%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
+        <h2 class="tableheader">Companion properties</h2>
+        <div class="table"><a data-name="1723249555%2FProperties%2F-1510994457" anchor-label="entries" id="1723249555%2FProperties%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
           <div class="table-row table-row_content" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
                   <div><a href="entries.html"><span><span>entries</span></span></a></div>
-<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2053031248%2FProperties%2F-1510994457"></span>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1723249555%2FProperties%2F-1510994457"></span>
                     <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="entries.html">entries</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.enums/-enum-entries/index.html">EnumEntries</a><span class="token operator">&lt;</span><a href="index.html">Measurement.Status</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Returns a representation of an immutable list of all enum entries, in the order they're declared.</p></div></div></div>
-                </div>
-              </div>
-            </div>
-          </div>
-<a data-name="-372974862%2FProperties%2F-1510994457" anchor-label="name" id="-372974862%2FProperties%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
-          <div class="table-row table-row_content" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
-            <div class="main-subrow keyValue ">
-              <div class=""><span class="inline-flex">
-                  <div><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-server-communication-status/-i-m-e-i_-r-e-a-d_-e-r-r-o-r/index.html#-372974862%2FProperties%2F-1510994457"><span><span>name</span></span></a></div>
-<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-372974862%2FProperties%2F-1510994457"></span>
-                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
-                  </span></span></div>
-              <div>
-                <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">val </span><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-server-communication-status/-i-m-e-i_-r-e-a-d_-e-r-r-o-r/index.html#-372974862%2FProperties%2F-1510994457">name</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
-                </div>
-              </div>
-            </div>
-          </div>
-<a data-name="-739389684%2FProperties%2F-1510994457" anchor-label="ordinal" id="-739389684%2FProperties%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
-          <div class="table-row table-row_content" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
-            <div class="main-subrow keyValue ">
-              <div class=""><span class="inline-flex">
-                  <div><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-server-communication-status/-i-m-e-i_-r-e-a-d_-e-r-r-o-r/index.html#-739389684%2FProperties%2F-1510994457"><span><span>ordinal</span></span></a></div>
-<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-739389684%2FProperties%2F-1510994457"></span>
-                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
-                  </span></span></div>
-              <div>
-                <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">val </span><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-server-communication-status/-i-m-e-i_-r-e-a-d_-e-r-r-o-r/index.html#-739389684%2FProperties%2F-1510994457">ordinal</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="entries.html">entries</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.enums/-enum-entries/index.html">EnumEntries</a><span class="token operator">&lt;</span><a href="index.html">Measurement.Status</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Returns an immutable <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.enums/-enum-entries/index.html">kotlin.enums.EnumEntries</a> list containing the constants of this enum type, in the order they're declared.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -286,13 +256,13 @@
         </div>
       </div>
       <div data-togglable="FUNCTION">
-        <h2 class="tableheader">Functions</h2>
-        <div class="table"><a data-name="-302808852%2FFunctions%2F-1510994457" anchor-label="valueOf" id="-302808852%2FFunctions%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
+        <h2 class="tableheader">Companion functions</h2>
+        <div class="table"><a data-name="2130927311%2FFunctions%2F-1510994457" anchor-label="valueOf" id="2130927311%2FFunctions%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
           <div class="table-row table-row_content" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
                   <div><a href="value-of.html"><span>value</span><wbr></wbr><span><span>Of</span></span></a></div>
-<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-302808852%2FFunctions%2F-1510994457"></span>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2130927311%2FFunctions%2F-1510994457"></span>
                     <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
                   </span></span></div>
               <div>
@@ -302,17 +272,51 @@
               </div>
             </div>
           </div>
-<a data-name="1936071416%2FFunctions%2F-1510994457" anchor-label="values" id="1936071416%2FFunctions%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
+<a data-name="-332015141%2FFunctions%2F-1510994457" anchor-label="values" id="-332015141%2FFunctions%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
           <div class="table-row table-row_content" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
                   <div><a href="values.html"><span><span>values</span></span></a></div>
-<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1936071416%2FFunctions%2F-1510994457"></span>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-332015141%2FFunctions%2F-1510994457"></span>
                     <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
                   </span></span></div>
               <div>
                 <div class="title">
                   <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="values.html"><span class="token function">values</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-array/index.html">Array</a><span class="token operator">&lt;</span><a href="index.html">Measurement.Status</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Returns an array containing the constants of this enum type, in the order they're declared.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="-372974862%2FProperties%2F-1510994457" anchor-label="name" id="-372974862%2FProperties%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-sim-card-status/-p-i-n_-r-e-q-u-i-r-e-d/index.html#-372974862%2FProperties%2F-1510994457"><span><span>name</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-372974862%2FProperties%2F-1510994457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">val </span><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-sim-card-status/-p-i-n_-r-e-q-u-i-r-e-d/index.html#-372974862%2FProperties%2F-1510994457">name</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-739389684%2FProperties%2F-1510994457" anchor-label="ordinal" id="-739389684%2FProperties%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-sim-card-status/-p-i-n_-r-e-q-u-i-r-e-d/index.html#-739389684%2FProperties%2F-1510994457"><span><span>ordinal</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-739389684%2FProperties%2F-1510994457"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">val </span><a href="../../../pl.efento.mobile.bluetooth.model.sensor.cellular/-sim-card-status/-p-i-n_-r-e-q-u-i-r-e-d/index.html#-739389684%2FProperties%2F-1510994457">ordinal</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div></div></div>
                 </div>
               </div>
             </div>

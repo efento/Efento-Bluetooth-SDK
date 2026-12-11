@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -107,7 +107,7 @@
   <div class="breadcrumbs"><a href="../../index.html">bluetooth</a><span class="delimiter">/</span><span class="current">pl.efento.mobile.bluetooth.api</span></div>
   <div class="cover ">
     <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
-    <div class="platform-hinted UnderCoverText" data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><p class="paragraph">Scanning and connections, plus the commands and notifications each kind of device supports.</p><p class="paragraph">A connection is created from EfentoBluetooth, then opened with <code class="lang-kotlin">connect()</code>. Commands are reached through its <code class="lang-kotlin">commands</code> property and arrive in reply to your request; notifications come through <code class="lang-kotlin">notifications</code> when the device decides to send them. One connection handles one command at a time.</p></div></div>
+    <div class="platform-hinted UnderCoverText" data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><p class="paragraph">Scanning and connections, plus the commands and notifications each kind of device supports.</p><p class="paragraph">A connection is created from <a href="../pl.efento.mobile.bluetooth/-efento-bluetooth/index.html">EfentoBluetooth</a>, then opened with <code class="lang-kotlin">connect()</code>. Commands are reached through its <code class="lang-kotlin">commands</code> property and arrive in reply to your request; notifications come through <code class="lang-kotlin">notifications</code> when the device decides to send them. One connection handles one command at a time.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button></div>
@@ -139,7 +139,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-bootloader-connection/index.html">BootloaderConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Represents a connection to an Efento device in bootloader mode.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-bootloader-connection/index.html">BootloaderConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Connection to an Efento device in bootloader mode.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -154,7 +154,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">sealed </span><span class="token keyword">interface </span><a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Manages connections with Efento devices. The <a href="-connection/index.html">Connection</a> interface allows you to establish and handle connections to Efento devices. Multiple instances of <a href="-connection/index.html">Connection</a> can be used to connect to several devices simultaneously. However, it's important to note that only one <a href="-connection/index.html">Connection</a> can be active per device at any given time.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">sealed </span><span class="token keyword">interface </span><a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">A connection to one Efento device. You can use several <a href="-connection/index.html">Connection</a>s to connect to several devices at the same time. Only one <a href="-connection/index.html">Connection</a> per device can be active at a time.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -184,7 +184,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-gateway-connection/index.html">GatewayConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Represents a connection to an Efento gateway.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-gateway-connection/index.html">GatewayConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Connection to an Efento gateway.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -214,7 +214,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-gateway-legacy-connection/index.html">GatewayLegacyConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Represents a connection to a legacy Efento gateway.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-gateway-legacy-connection/index.html">GatewayLegacyConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Connection to a legacy Efento gateway.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -259,7 +259,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-hibernation-connection/index.html">HibernationConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Represents a connection to an Efento sensor in forced hibernation mode (<a href="../pl.efento.mobile.bluetooth.model/-sensor-in-hibernation/-hibernation-mode/-f-o-r-c-e-d/index.html">SensorInHibernation.HibernationMode.FORCED</a>).</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-hibernation-connection/index.html">HibernationConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Connection to an Efento sensor in forced hibernation mode (<a href="../pl.efento.mobile.bluetooth.model/-sensor-in-hibernation/-hibernation-mode/-f-o-r-c-e-d/index.html">SensorInHibernation.HibernationMode.FORCED</a>).</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -274,7 +274,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-scanner/index.html">Scanner</a></div><div class="brief "><p class="paragraph">Allows to scan for Efento devices.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-scanner/index.html">Scanner</a></div><div class="brief "><p class="paragraph">Scans for Efento devices.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -304,7 +304,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-sensor-connection/index.html">SensorConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Represents a connection to an Efento sensor (software version 7 and later).</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-sensor-connection/index.html">SensorConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Connection to an Efento sensor (software version 7 and later).</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -349,7 +349,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-sensor-legacy-connection/index.html">SensorLegacyConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Represents a connection to a legacy Efento sensor (software version 6 and earlier).</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-sensor-legacy-connection/index.html">SensorLegacyConnection</a> : <a href="-connection/index.html">Connection</a></div><div class="brief "><p class="paragraph">Connection to a legacy Efento sensor (software version 6 and earlier).</p></div></div></div>
                 </div>
               </div>
             </div>

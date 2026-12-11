@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -107,7 +107,7 @@
   <div class="breadcrumbs"><a href="../../../index.html">bluetooth</a><span class="delimiter">/</span><a href="../index.html">pl.efento.mobile.bluetooth.api</a><span class="delimiter">/</span><span class="current">GatewayConnection</span></div>
   <div class="cover ">
     <h1 class="cover"><span>Gateway</span><wbr></wbr><span><span>Connection</span></span></h1>
-    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="index.html">GatewayConnection</a> : <a href="../-connection/index.html">Connection</a></div><p class="paragraph">Represents a connection to an Efento gateway.</p></div></div>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="index.html">GatewayConnection</a> : <a href="../-connection/index.html">Connection</a></div><p class="paragraph">Connection to an Efento gateway.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
@@ -124,7 +124,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="commands.html">commands</a><span class="token operator">: </span><a href="../-gateway-commands/index.html">GatewayCommands</a></div><div class="brief "><p class="paragraph">Commands for Efento gateway</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="commands.html">commands</a><span class="token operator">: </span><a href="../-gateway-commands/index.html">GatewayCommands</a></div><div class="brief "><p class="paragraph">Commands for the gateway.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -139,7 +139,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="../-connection/is-connected.html">isConnected</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">Checks if the connection is initialized and established. Returns true if the connection is active, false otherwise.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="../-connection/is-connected.html">isConnected</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph"><code class="lang-kotlin">true</code> when the device is connected and fully set up, so commands can run. Becomes <code class="lang-kotlin">true</code> once <a href="../-connection/connect.html">connect</a> completes and <code class="lang-kotlin">false</code> as soon as the connection drops.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -154,7 +154,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="notifications.html">notifications</a><span class="token operator">: </span><a href="../-gateway-notifications/index.html">GatewayNotifications</a></div><div class="brief "><p class="paragraph">Notifications sent by gateway</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">val </span><a href="notifications.html">notifications</a><span class="token operator">: </span><a href="../-gateway-notifications/index.html">GatewayNotifications</a></div><div class="brief "><p class="paragraph">Notifications the gateway sends.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -169,7 +169,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">var </span><a href="password.html">password</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Gateway password which is used to exchange data with encrypted gateway.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">var </span><a href="password.html">password</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Gateway password, used to encrypt the data exchanged with the gateway.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -188,7 +188,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">suspend </span><span class="token keyword">fun </span><a href="../-connection/connect.html"><span class="token function">connect</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Establishes and initializes a new connection. Safe to call when already connected — returns immediately without reconnecting.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">suspend </span><span class="token keyword">fun </span><a href="../-connection/connect.html"><span class="token function">connect</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Connects to the device and sets up the connection. Safe to call when already connected: returns at once and keeps the existing connection. A call made while another <a href="../-connection/connect.html">connect</a> on this instance is running waits for it. It then returns if the device is connected, or connects itself. Fails with <a href="../../pl.efento.mobile.bluetooth.exception/-device-disconnected-exception/index.html">DeviceDisconnectedException</a> when the device cannot be reached, or when <a href="../-connection/disconnect.html">disconnect</a> stops it. Fails with <a href="../../pl.efento.mobile.bluetooth.exception/-bluetooth-connection-exception/index.html">BluetoothConnectionException</a> when a different <a href="../-connection/index.html">Connection</a> instance holds an active connection to the same device, or when the device is the wrong type for this connection, e.g. a v6 sensor opened with <a href="../../pl.efento.mobile.bluetooth/-efento-bluetooth/sensor-connection.html">EfentoBluetooth.sensorConnection</a>. The error message names the factory method to use. Cancelling the calling coroutine, e.g. with <code class="lang-kotlin">withTimeout</code>, stops the connect with <code class="lang-kotlin">CancellationException</code>.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -203,7 +203,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">suspend </span><span class="token keyword">fun </span><a href="../-connection/disconnect.html"><span class="token function">disconnect</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Terminates the existing connection. Safe to call when already disconnected — returns immediately without throwing.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">suspend </span><span class="token keyword">fun </span><a href="../-connection/disconnect.html"><span class="token function">disconnect</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Ends the connection. Safe to call when already disconnected — returns immediately without throwing. Ends the connection even when the calling coroutine is already cancelled, so it is safe in a <code class="lang-kotlin">finally</code> block. Also stops a <a href="../-connection/connect.html">connect</a> in progress, which then fails with <a href="../../pl.efento.mobile.bluetooth.exception/-device-disconnected-exception/index.html">DeviceDisconnectedException</a> with <a href="../../pl.efento.mobile.bluetooth.model/-disconnect-reason/-requested/index.html">DisconnectReason.Requested</a>. A <a href="../-connection/connect.html">connect</a> still waiting for that one then starts its own attempt.</p></div></div></div>
                 </div>
               </div>
             </div>

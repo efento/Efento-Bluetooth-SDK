@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true"
@@ -109,7 +109,7 @@
     <h1 class="cover"><span>Android</span><wbr></wbr><span><span>Logger</span></span></h1>
     <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
       <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":bluetooth/androidMain" data-filterable-set=":bluetooth/androidMain" data-active="" data-toggle=":bluetooth/androidMain">android</button></div>
-<div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/androidMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">AndroidLogger</a> : <a href="../-bluetooth-log-listener/index.html">BluetoothLogListener</a></div><p class="paragraph">This implementation writes log messages to Android's logcat console</p></div>    </div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/androidMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">AndroidLogger</a> : <a href="../-bluetooth-log-listener/index.html">BluetoothLogListener</a></div><p class="paragraph">A log listener that writes log messages to Android's logcat.</p></div>    </div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
@@ -135,21 +135,42 @@
           </div>
         </div>
       </div>
-      <div data-togglable="FUNCTION">
-        <h2 class="tableheader">Functions</h2>
-        <div class="table"><a data-name="1213812640%2FFunctions%2F2040494867" anchor-label="log" id="1213812640%2FFunctions%2F2040494867" data-filterable-set=":bluetooth/androidMain"></a>
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="2037802374%2FProperties%2F2040494867" anchor-label="minLevel" id="2037802374%2FProperties%2F2040494867" data-filterable-set=":bluetooth/androidMain"></a>
           <div class="table-row table-row_content" data-filterable-current=":bluetooth/androidMain" data-filterable-set=":bluetooth/androidMain">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
-                  <div><a href="log.html"><span><span>log</span></span></a></div>
-<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1213812640%2FFunctions%2F2040494867"></span>
+                  <div><a href="../-bluetooth-log-listener/min-level.html"><span>min</span><wbr></wbr><span><span>Level</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2037802374%2FProperties%2F2040494867"></span>
                     <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
                   </span></span></div>
               <div>
                 <div class="title">
                   <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
                     <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":bluetooth/androidMain" data-filterable-set=":bluetooth/androidMain" data-active="" data-toggle=":bluetooth/androidMain">android</button></div>
-<div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/androidMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">fun </span><a href="log.html"><span class="token function">log</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">level<span class="token operator">: </span><a href="../-bluetooth-log-listener/-level/index.html">BluetoothLogListener.Level</a><span class="token punctuation">, </span></span><span class="parameter ">tag<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">message<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Called for each message the library logs.</p></div><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">fun </span><a href="log.html"><span class="token function">log</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">level<span class="token operator">: </span><a href="../-bluetooth-log-listener/-level/index.html">BluetoothLogListener.Level</a><span class="token punctuation">, </span></span><span class="parameter ">tag<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">message<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">throwable<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-throwable/index.html">Throwable</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Called for each message the library logs together with the error that caused it.</p></div></div>                  </div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/androidMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">val </span><a href="../-bluetooth-log-listener/min-level.html">minLevel</a><span class="token operator">: </span><a href="../-bluetooth-log-listener/-level/index.html">BluetoothLogListener.Level</a></div><div class="brief "><p class="paragraph">The lowest level this listener receives. Messages below it are dropped before their text is built. Defaults to <a href="../-bluetooth-log-listener/-level/-d-e-b-u-g/index.html">Level.DEBUG</a>, so every message is received.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="2134567003%2FFunctions%2F2040494867" anchor-label="log" id="2134567003%2FFunctions%2F2040494867" data-filterable-set=":bluetooth/androidMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":bluetooth/androidMain" data-filterable-set=":bluetooth/androidMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="log.html"><span><span>log</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2134567003%2FFunctions%2F2040494867"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":bluetooth/androidMain" data-filterable-set=":bluetooth/androidMain" data-active="" data-toggle=":bluetooth/androidMain">android</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/androidMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">fun </span><a href="log.html"><span class="token function">log</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">level<span class="token operator">: </span><a href="../-bluetooth-log-listener/-level/index.html">BluetoothLogListener.Level</a><span class="token punctuation">, </span></span><span class="parameter ">tag<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">message<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">throwable<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-throwable/index.html">Throwable</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Called for each message the library logs.</p></div></div>                  </div>
                 </div>
               </div>
             </div>

@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -107,7 +107,7 @@
   <div class="breadcrumbs"><a href="../../../index.html">bluetooth</a><span class="delimiter">/</span><a href="../index.html">pl.efento.mobile.bluetooth.api</a><span class="delimiter">/</span><span class="current">Scanner</span></div>
   <div class="cover ">
     <h1 class="cover"><span><span>Scanner</span></span></h1>
-    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="index.html">Scanner</a></div><p class="paragraph">Allows to scan for Efento devices.</p><p class="paragraph"><a href="device-flow.html">deviceFlow</a> can be collected alongside active <a href="../-connection/index.html">Connection</a>s. See <a href="../../pl.efento.mobile.bluetooth/-efento-bluetooth/index.html">pl.efento.mobile.bluetooth.EfentoBluetooth</a> for the threading contract.</p></div></div>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="index.html">Scanner</a></div><p class="paragraph">Scans for Efento devices.</p><p class="paragraph">Only one scan can run at a time in the app. If you collect <a href="device-flow.html">deviceFlow</a> while another collection is still running, it fails with <a href="../../pl.efento.mobile.bluetooth.exception/-bluetooth-scan-exception/index.html">BluetoothScanException</a>. Stop the running collection with <code class="lang-kotlin">cancelAndJoin()</code> before starting the next one: a plain <code class="lang-kotlin">cancel()</code> returns before the scan has stopped. Each <a href="index.html">Scanner</a> has its own filters, keys and update interval, so create one for each use.</p><p class="paragraph"><a href="device-flow.html">deviceFlow</a> can be collected alongside active <a href="../-connection/index.html">Connection</a>s. See <a href="../../pl.efento.mobile.bluetooth/-efento-bluetooth/index.html">EfentoBluetooth</a> for the threading contract.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
@@ -124,7 +124,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="device-flow.html"><span class="token function">deviceFlow</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><span data-unresolved-link="kotlinx.coroutines.flow/Flow///PointingToDeclaration/">Flow</span><span class="token operator">&lt;</span><a href="../../pl.efento.mobile.bluetooth.model/-device/index.html">Device</a><span class="token operator">&gt;</span></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="device-flow.html"><span class="token function">deviceFlow</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><span data-unresolved-link="kotlinx.coroutines.flow/Flow///PointingToDeclaration/">Flow</span><span class="token operator">&lt;</span><a href="../../pl.efento.mobile.bluetooth.model/-device/index.html">Device</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Scans for Efento devices and emits each <a href="../../pl.efento.mobile.bluetooth.model/-device/index.html">Device</a> found.</p></div></div></div>
                 </div>
               </div>
             </div>

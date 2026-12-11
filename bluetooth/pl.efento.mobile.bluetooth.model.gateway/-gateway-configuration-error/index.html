@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -107,24 +107,24 @@
   <div class="breadcrumbs"><a href="../../../index.html">bluetooth</a><span class="delimiter">/</span><a href="../index.html">pl.efento.mobile.bluetooth.model.gateway</a><span class="delimiter">/</span><span class="current">GatewayConfigurationError</span></div>
   <div class="cover ">
     <h1 class="cover"><span>Gateway</span><wbr></wbr><span>Configuration</span><wbr></wbr><span><span>Error</span></span></h1>
-    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="index.html">GatewayConfigurationError</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>group<span class="token operator">: </span><a href="-group/index.html">GatewayConfigurationError.Group</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>error<span class="token operator">: </span><a href="-error/index.html">GatewayConfigurationError.Error</a></span></span><span class="token punctuation">)</span></div><p class="paragraph">Represents an error related to gateway configuration.</p></div></div>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="index.html">GatewayConfigurationError</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>group<span class="token operator">: </span><a href="-group/index.html">GatewayConfigurationError.Group</a><span class="token operator">?</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>error<span class="token operator">: </span><a href="-error/index.html">GatewayConfigurationError.Error</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><p class="paragraph">A configuration group the gateway rejected, and why.</p><p class="paragraph"><a href="group.html">group</a> and <a href="error.html">error</a> are <code class="lang-kotlin">null</code> when this library version does not know the code the gateway sent. The code is then written to the log.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
     <div class="tabs-section-body">
       <div data-togglable="CONSTRUCTOR">
         <h2 class="tableheader">Constructors</h2>
-        <div class="table"><a data-name="713301873%2FConstructors%2F-1510994457" anchor-label="GatewayConfigurationError" id="713301873%2FConstructors%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
+        <div class="table"><a data-name="353680753%2FConstructors%2F-1510994457" anchor-label="GatewayConfigurationError" id="353680753%2FConstructors%2F-1510994457" data-filterable-set=":bluetooth/commonMain"></a>
           <div class="table-row table-row_content" data-togglable="CONSTRUCTOR" data-filterable-current=":bluetooth/commonMain" data-filterable-set=":bluetooth/commonMain">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
                   <div><a href="-gateway-configuration-error.html"><span>Gateway</span><wbr></wbr><span>Configuration</span><wbr></wbr><span><span>Error</span></span></a></div>
-<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="713301873%2FConstructors%2F-1510994457"></span>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="353680753%2FConstructors%2F-1510994457"></span>
                     <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">group<span class="token operator">: </span><a href="-group/index.html">GatewayConfigurationError.Group</a><span class="token punctuation">, </span></span><span class="parameter ">error<span class="token operator">: </span><a href="-error/index.html">GatewayConfigurationError.Error</a></span></span><span class="token punctuation">)</span></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">group<span class="token operator">: </span><a href="-group/index.html">GatewayConfigurationError.Group</a><span class="token operator">?</span><span class="token punctuation">, </span></span><span class="parameter ">error<span class="token operator">: </span><a href="-error/index.html">GatewayConfigurationError.Error</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div></div></div>
                 </div>
               </div>
             </div>
@@ -143,7 +143,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">enum </span><a href="-error/index.html">Error</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-error/index.html">GatewayConfigurationError.Error</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Enum representing the specific error code describing the issue.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-error/index.html">Error</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-error/index.html">GatewayConfigurationError.Error</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Why the gateway rejected a configuration group.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -158,7 +158,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">enum </span><a href="-group/index.html">Group</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-group/index.html">GatewayConfigurationError.Group</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Enum representing the configuration group that caused the error.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-group/index.html">Group</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-group/index.html">GatewayConfigurationError.Group</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Group of configuration parameters that the gateway checks and applies together.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -177,7 +177,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="error.html">error</a><span class="token operator">: </span><a href="-error/index.html">GatewayConfigurationError.Error</a></div><div class="brief "><p class="paragraph">The specific error code describing the issue.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="error.html">error</a><span class="token operator">: </span><a href="-error/index.html">GatewayConfigurationError.Error</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Why the gateway rejected the group, or <code class="lang-kotlin">null</code> if the code is unknown.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -192,7 +192,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="group.html">group</a><span class="token operator">: </span><a href="-group/index.html">GatewayConfigurationError.Group</a></div><div class="brief "><p class="paragraph">The configuration group that caused the error.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="group.html">group</a><span class="token operator">: </span><a href="-group/index.html">GatewayConfigurationError.Group</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Configuration group the gateway rejected, or <code class="lang-kotlin">null</code> if the code is unknown.</p></div></div></div>
                 </div>
               </div>
             </div>

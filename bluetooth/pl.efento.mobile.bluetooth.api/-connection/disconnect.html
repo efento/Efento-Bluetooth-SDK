@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -108,7 +108,7 @@
   <div class="cover ">
     <h1 class="cover"><span><span>disconnect</span></span></h1>
   </div>
-  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">suspend </span><span class="token keyword">fun </span><a href="disconnect.html"><span class="token function">disconnect</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><p class="paragraph">Terminates the existing connection. Safe to call when already disconnected — returns immediately without throwing.</p></div></div>
+  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">suspend </span><span class="token keyword">fun </span><a href="disconnect.html"><span class="token function">disconnect</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><p class="paragraph">Ends the connection. Safe to call when already disconnected — returns immediately without throwing. Ends the connection even when the calling coroutine is already cancelled, so it is safe in a <code class="lang-kotlin">finally</code> block. Also stops a <a href="connect.html">connect</a> in progress, which then fails with <a href="../../pl.efento.mobile.bluetooth.exception/-device-disconnected-exception/index.html">DeviceDisconnectedException</a> with <a href="../../pl.efento.mobile.bluetooth.model/-disconnect-reason/-requested/index.html">DisconnectReason.Requested</a>. A <a href="connect.html">connect</a> still waiting for that one then starts its own attempt.</p></div></div>
 </div>
     <div class="footer">
         <div class="footer--container">

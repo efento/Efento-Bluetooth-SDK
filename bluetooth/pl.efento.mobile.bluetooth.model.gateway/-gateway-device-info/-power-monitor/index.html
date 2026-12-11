@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -107,7 +107,7 @@
   <div class="breadcrumbs"><a href="../../../../index.html">bluetooth</a><span class="delimiter">/</span><a href="../../index.html">pl.efento.mobile.bluetooth.model.gateway</a><span class="delimiter">/</span><a href="../index.html">GatewayDeviceInfo</a><span class="delimiter">/</span><span class="current">PowerMonitor</span></div>
   <div class="cover ">
     <h1 class="cover"><span>Power</span><wbr></wbr><span><span>Monitor</span></span></h1>
-    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="index.html">PowerMonitor</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>chargingStatus<span class="token operator">: </span><a href="-charging-status/index.html">GatewayDeviceInfo.PowerMonitor.ChargingStatus</a><span class="token operator">?</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>batteryChargeLevel<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><p class="paragraph">This data class holds information about the gateway device's power status.</p></div></div>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="index.html">PowerMonitor</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>chargingStatus<span class="token operator">: </span><a href="-charging-status/index.html">GatewayDeviceInfo.PowerMonitor.ChargingStatus</a><span class="token operator">?</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>batteryChargeLevel<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><p class="paragraph">Power status of the gateway.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
@@ -143,7 +143,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">enum </span><a href="-charging-status/index.html">ChargingStatus</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-charging-status/index.html">GatewayDeviceInfo.PowerMonitor.ChargingStatus</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Whether the gateway is charging its battery.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-charging-status/index.html">ChargingStatus</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-charging-status/index.html">GatewayDeviceInfo.PowerMonitor.ChargingStatus</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Whether the gateway is charging its battery.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -162,7 +162,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="battery-charge-level.html">batteryChargeLevel</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The battery charge level of the gateway device. Range: 0:100.                                                                                                            * This field is only present when USB is unplugged.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="battery-charge-level.html">batteryChargeLevel</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The battery charge level of the gateway in percent. Range: 0:100. <code class="lang-kotlin">null</code> while the USB cable is plugged in, because the gateway does not report it then.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -177,7 +177,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="charging-status.html">chargingStatus</a><span class="token operator">: </span><a href="-charging-status/index.html">GatewayDeviceInfo.PowerMonitor.ChargingStatus</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The charging status of the gateway device.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="charging-status.html">chargingStatus</a><span class="token operator">: </span><a href="-charging-status/index.html">GatewayDeviceInfo.PowerMonitor.ChargingStatus</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The charging status of the gateway, or <code class="lang-kotlin">null</code> if the gateway doesn't report it.</p></div></div></div>
                 </div>
               </div>
             </div>

@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -107,7 +107,7 @@
   <div class="breadcrumbs"><a href="../../../../index.html">bluetooth</a><span class="delimiter">/</span><a href="../../index.html">pl.efento.mobile.bluetooth.model.gateway</a><span class="delimiter">/</span><a href="../index.html">GatewayDeviceInfo</a><span class="delimiter">/</span><span class="current">HardwareInfo</span></div>
   <div class="cover ">
     <h1 class="cover"><span>Hardware</span><wbr></wbr><span><span>Info</span></span></h1>
-    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="index.html">HardwareInfo</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>gatewayModel<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>networkInterfaceType<span class="token operator">: </span><a href="-network-interface-type/index.html">GatewayDeviceInfo.HardwareInfo.NetworkInterfaceType</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><p class="paragraph">This data class holds information about the gateway device's hardware.</p></div></div>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="index.html">HardwareInfo</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>gatewayModel<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>networkInterfaceType<span class="token operator">: </span><a href="-network-interface-type/index.html">GatewayDeviceInfo.HardwareInfo.NetworkInterfaceType</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><p class="paragraph">Hardware of the gateway.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
@@ -143,7 +143,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">enum </span><a href="-network-interface-type/index.html">NetworkInterfaceType</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-network-interface-type/index.html">GatewayDeviceInfo.HardwareInfo.NetworkInterfaceType</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Hardware the gateway uses to reach the network.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-network-interface-type/index.html">NetworkInterfaceType</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-network-interface-type/index.html">GatewayDeviceInfo.HardwareInfo.NetworkInterfaceType</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Hardware the gateway uses to reach the network.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -162,7 +162,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="gateway-model.html">gatewayModel</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">The model of the gateway device.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="gateway-model.html">gatewayModel</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">The model of the gateway.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -177,7 +177,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="network-interface-type.html">networkInterfaceType</a><span class="token operator">: </span><a href="-network-interface-type/index.html">GatewayDeviceInfo.HardwareInfo.NetworkInterfaceType</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The type of network interface used by the gateway (optional).</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="network-interface-type.html">networkInterfaceType</a><span class="token operator">: </span><a href="-network-interface-type/index.html">GatewayDeviceInfo.HardwareInfo.NetworkInterfaceType</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The type of network interface used by the gateway, or <code class="lang-kotlin">null</code> if the gateway doesn't report it.</p></div></div></div>
                 </div>
               </div>
             </div>

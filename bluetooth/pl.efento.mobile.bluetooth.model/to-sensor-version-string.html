@@ -43,7 +43,7 @@
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
         <div class="library-version" id="library-version">
-2.6.0        </div>
+3.0.0        </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
                 <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true"
@@ -108,7 +108,7 @@
   <div class="cover ">
     <h1 class="cover"><span>to</span><wbr></wbr><span>Sensor</span><wbr></wbr><span>Version</span><wbr></wbr><span><span>String</span></span></h1>
   </div>
-  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-software-version/index.html">SoftwareVersion</a><span class="token punctuation">.</span><a href="to-sensor-version-string.html"><span class="token function">toSensorVersionString</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><p class="paragraph">For sensors with a major version less than 6, the version numbers are formatted differently compared to sensors with a major version of 6 or higher. This method ensures that the version is represented in the appropriate format depending on the major version.</p><span class="kdoc-tag"><h4 class="">Return</h4><p class="paragraph">string representation of the sensor software version.</p></span></div></div>
+  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":bluetooth/commonMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-software-version/index.html">SoftwareVersion</a><span class="token punctuation">.</span><a href="to-sensor-version-string.html"><span class="token function">toSensorVersionString</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><p class="paragraph">Formats a sensor software version the way the sensor shows it. A major version below 6 is shown as two hex numbers, e.g. <code class="lang-kotlin">05.0A</code>. Version 6 and newer is shown as by <a href="-software-version/to-string.html">SoftwareVersion.toString</a>.</p><span class="kdoc-tag"><h4 class="">Return</h4><p class="paragraph">the sensor software version as text</p></span></div></div>
 </div>
     <div class="footer">
         <div class="footer--container">
