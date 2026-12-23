@@ -2,6 +2,7 @@ package pl.efento.mobile.bluetooth.example.ui.details
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -9,9 +10,14 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import pl.efento.mobile.bluetooth.EfentoBluetooth
+import pl.efento.mobile.bluetooth.api.Connection
+import pl.efento.mobile.bluetooth.api.SensorConnection
+import pl.efento.mobile.bluetooth.api.SensorLegacyConnection
 import pl.efento.mobile.bluetooth.example.service.navigation.Destination
 import pl.efento.mobile.bluetooth.example.service.navigation.NavigationService
-import pl.efento.mobile.bluetooth.example.util.time.timestampToString
+import pl.efento.mobile.bluetooth.exception.DeviceDisconnectedException
+import pl.efento.mobile.bluetooth.model.Channel
+import pl.efento.mobile.bluetooth.model.sensor.MeasurementsPacket
 
 internal class DetailsViewModel(
     private val key: Destination.Device,
@@ -53,19 +59,38 @@ internal class DetailsViewModel(
             )
         }
 
-        val connection = EfentoBluetooth.sensorConnection(
-            deviceID = key.deviceId,
-            bluetoothMacAddress = key.address,
-            resetCode = 1111, // put your pin code here
-            encryptionKey = "" // put your encryption key here
-        )
+        // Sensors older than software version 7 need a different connection: Sensor.isLegacy from the scan tells which.
+        val connection: Connection = if (key.isLegacy) {
+            EfentoBluetooth.sensorLegacyConnection(
+                deviceID = key.deviceId,
+                bluetoothMacAddress = key.address,
+                pin = 1111, // put your PIN here (printed on the device's sticker)
+                encryptionKey = null // put your encryption key here if the sensor is encrypted
+            )
+        } else {
+            EfentoBluetooth.sensorConnection(
+                deviceID = key.deviceId,
+                bluetoothMacAddress = key.address,
+                pin = 1111, // put your PIN here (printed on the device's sticker)
+                encryptionKey = null // put your encryption key here if the sensor is encrypted
+            )
+        }
 
         try {
             connection.connect()
 
-            val measurements = connection.commands.downloadMeasurements { }.entries.first().value.flatMap { firstMeasurementPacket ->
-                firstMeasurementPacket.measurements.map { measurement ->
-                    timestampToString(measurement.timestamp) to measurement.measurement.value.toString()
+            val packets: Map<Channel, List<MeasurementsPacket>> = when (connection) {
+                is SensorConnection       -> connection.commands.downloadMeasurements()
+                is SensorLegacyConnection -> connection.commands.downloadMeasurements()
+                else                      -> error("Not a sensor connection: $connection")
+            }
+
+            // This example shows the first channel only.
+            val measurements = packets.values.firstOrNull().orEmpty().flatMap { packet ->
+                packet.measurements.map { (timestamp, measurement) ->
+                    // The value means something only when the status is VALID.
+                    val text = if (measurement.isValid) measurement.value.toString() else measurement.status.toString()
+                    timestamp.toString() to text
                 }
             }
 
@@ -76,6 +101,15 @@ internal class DetailsViewModel(
                 )
             }
 
+        } catch (ex: CancellationException) {
+            throw ex // the screen was closed
+        } catch (ex: DeviceDisconnectedException) {
+            // The reason tells Bluetooth being turned off from a device out of range.
+            _state.update { state ->
+                state.copy(
+                    error = "Disconnected (${ex.reason}): ${ex.message}",
+                )
+            }
         } catch (ex: Exception) {
             _state.update { state ->
                 state.copy(
@@ -83,6 +117,7 @@ internal class DetailsViewModel(
                 )
             }
         } finally {
+            // Ends the connection also when this coroutine is already cancelled.
             connection.disconnect()
         }
     }

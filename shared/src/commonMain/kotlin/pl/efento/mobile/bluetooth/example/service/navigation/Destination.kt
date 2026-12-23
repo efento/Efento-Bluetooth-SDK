@@ -14,7 +14,7 @@ internal sealed class Destination: ViewModelStoreOwner {
         override val viewModelStore: ViewModelStore = ViewModelStore()
     }
 
-    data class Device(val deviceId: DeviceID, val address: BluetoothMacAddress) : Destination() {
+    data class Device(val deviceId: DeviceID, val address: BluetoothMacAddress, val isLegacy: Boolean) : Destination() {
         override val viewModelStore: ViewModelStore = ViewModelStore()
     }
 }

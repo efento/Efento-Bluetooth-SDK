@@ -1,24 +1,10 @@
 import org.jetbrains.kotlin.gradle.ExperimentalKotlinGradlePluginApi
-import org.jetbrains.kotlin.gradle.plugin.KotlinSourceSetTree
 
 plugins {
     alias(libs.plugins.kotlin.multiplatform)
-    alias(libs.plugins.android.library)
+    alias(libs.plugins.android.kotlin.multiplatform.library)
     alias(libs.plugins.jetbrains.compose)
     alias(libs.plugins.compose.compiler)
-}
-
-android {
-    namespace = "pl.efento.mobile.bluetooth.example.shared"
-    compileSdk = libs.versions.compileSdk.get().toInt()
-    defaultConfig {
-        minSdk = libs.versions.minSdk.get().toInt()
-    }
-
-    @Suppress("UnstableApiUsage")
-    testOptions {
-        unitTests.isReturnDefaultValues = true
-    }
 }
 
 @OptIn(ExperimentalKotlinGradlePluginApi::class)
@@ -29,8 +15,14 @@ kotlin {
         freeCompilerArgs.add("-Xexpect-actual-classes")
     }
 
-    androidTarget {
-        unitTestVariant.sourceSetTree.set(KotlinSourceSetTree.test)
+    android {
+        namespace = "pl.efento.mobile.bluetooth.example.shared"
+        compileSdk = libs.versions.compileSdk.get().toInt()
+        minSdk = libs.versions.minSdk.get().toInt()
+
+        withHostTest {
+            isReturnDefaultValues = true
+        }
     }
 
     listOf(
@@ -44,10 +36,11 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
-            api(compose.runtime)
-            api(compose.foundation)
-            api(compose.ui)
-            api(compose.material3)
+            api(libs.compose.runtime)
+            api(libs.compose.foundation)
+            api(libs.compose.ui)
+            api(libs.compose.material3)
+            implementation(libs.compose.material.icons.core)
             implementation(libs.kotlinx.coroutines.core)
 
             implementation(libs.androidx.lifecycle.viewmodel)
@@ -65,10 +58,6 @@ kotlin {
 
         androidMain.dependencies {
             api(libs.androidx.activity.compose)
-        }
-
-        iosMain.dependencies {
-            api(libs.efento.bluetooth)
         }
     }
 }

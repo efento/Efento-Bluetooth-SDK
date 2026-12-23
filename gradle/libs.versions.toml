@@ -1,17 +1,19 @@
 [versions]
 # Plugins
-compileSdk = "36"
-targetSdk = "36"
+compileSdk = "37"
+targetSdk = "37"
 minSdk = "23"
-agp = "8.13.2"
-kotlin = "2.3.20"
-jetbrains-compose-plugin = "1.10.3"
+agp = "9.5.1"
+kotlin = "2.4.21"
+jetbrains-compose = "1.12.2"
+jetbrains-compose-material3 = "1.9.0" # the version that goes with jetbrains-compose
+compose-material-icons-core = "1.7.3" # frozen artifact, no longer bundled with material3
 
 #Bluetooth
-bluetooth = "2.4.0"
+bluetooth = "3.0.0"
 
 # Kotlin
-coroutines = "1.10.2"
+coroutines = "1.11.0"
 
 # Koin
 koin = "4.2.1"
@@ -21,6 +23,13 @@ androidx-activity-compose = "1.13.0"
 androidx-lifecycle = "2.10.0"
 
 [libraries]
+# Compose
+compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "jetbrains-compose" }
+compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "jetbrains-compose" }
+compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "jetbrains-compose" }
+compose-material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "jetbrains-compose-material3" }
+compose-material-icons-core = { module = "org.jetbrains.compose.material:material-icons-core", version.ref = "compose-material-icons-core" }
+
 #Bluetooth
 efento-bluetooth = { module = "pl.efento.mobile:bluetooth", version.ref = "bluetooth" }
 
@@ -39,8 +48,7 @@ androidx-lifecycle-viewmodel = { group = "org.jetbrains.androidx.lifecycle", nam
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
-android-library = { id = "com.android.library", version.ref = "agp" }
+android-kotlin-multiplatform-library = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
 kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
-jetbrains-compose = { id = "org.jetbrains.compose", version.ref = "jetbrains-compose-plugin" }
+jetbrains-compose = { id = "org.jetbrains.compose", version.ref = "jetbrains-compose" }
 compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
