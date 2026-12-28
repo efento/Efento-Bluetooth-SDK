@@ -2,7 +2,6 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.jetbrains.compose)
     alias(libs.plugins.compose.compiler)
-    alias(libs.plugins.kotlin.android)
 }
 
 android {
@@ -28,13 +27,12 @@ android {
             isDebuggable = true
         }
     }
+}
 
-    kotlin {
-        compilerOptions {
-            jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_1_8)
-        }
-    }
-    dependencies {
-        implementation(projects.example.shared)
-    }
+kotlin {
+    jvmToolchain(17)
+}
+
+dependencies {
+    implementation(projects.example.shared)
 }

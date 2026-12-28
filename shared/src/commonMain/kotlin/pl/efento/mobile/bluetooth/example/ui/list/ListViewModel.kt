@@ -3,6 +3,7 @@ package pl.efento.mobile.bluetooth.example.ui.list
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.cancelAndJoin
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -13,8 +14,6 @@ import kotlinx.coroutines.launch
 import pl.efento.mobile.bluetooth.EfentoBluetooth
 import pl.efento.mobile.bluetooth.example.service.navigation.Destination
 import pl.efento.mobile.bluetooth.example.service.navigation.NavigationService
-import pl.efento.mobile.bluetooth.model.BluetoothMacAddress
-import pl.efento.mobile.bluetooth.model.DeviceID
 import pl.efento.mobile.bluetooth.model.Sensor
 
 internal class ListViewModel(
@@ -24,8 +23,8 @@ internal class ListViewModel(
 
     data class State(
         val error: String?,
-        val devices: List<Pair<String, BluetoothMacAddress>>,
-        val onDeviceClick: (DeviceID, BluetoothMacAddress) -> Unit,
+        val devices: List<ScannedSensor>,
+        val onDeviceClick: (ScannedSensor) -> Unit,
     )
 
     private val initialState = State(
@@ -52,24 +51,29 @@ internal class ListViewModel(
     private fun scanForDevices() = viewModelScope.launch {
         EfentoBluetooth.scanner().deviceFlow()
             .catch { onScanError(it) }
-            .filterIsInstance(Sensor::class) // filter only Sensor objects
-            .collect { device ->
-                if (_state.value.devices.any { it.first.contentEquals(device.id) }) {
+            .filterIsInstance(Sensor::class) // this example shows sensors only
+            .collect { sensor ->
+                if (_state.value.devices.any { it.id == sensor.id }) {
                     return@collect
                 }
 
                 _state.update { state ->
                     state.copy(
-                        devices = state.devices + listOf(device.id to device.bluetoothMacAddress)
+                        devices = state.devices + ScannedSensor(sensor.id, sensor.bluetoothMacAddress, sensor.isLegacy)
                     )
                 }
             }
     }
 
-    private fun onDeviceClick(deviceId: DeviceID, address: BluetoothMacAddress) {
-        sensorFlowJob?.cancel()
+    private fun onDeviceClick(sensor: ScannedSensor) {
+        val scanJob = sensorFlowJob ?: return
         sensorFlowJob = null
-        navigationService.navigate(Destination.Device(deviceId, address))
+
+        viewModelScope.launch {
+            // Only one scan can run at a time: wait until this one has stopped, so the next one can start.
+            scanJob.cancelAndJoin()
+            navigationService.navigate(Destination.Device(sensor.id, sensor.address, sensor.isLegacy))
+        }
     }
 
     //---

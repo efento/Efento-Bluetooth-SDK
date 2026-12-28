@@ -19,15 +19,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
-import pl.efento.mobile.bluetooth.model.BluetoothMacAddress
-import pl.efento.mobile.bluetooth.model.DeviceID
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ListScreen(
     error: String?,
-    devices: List<Pair<DeviceID, BluetoothMacAddress>>,
-    onDeviceClick: (DeviceID, BluetoothMacAddress) -> Unit
+    devices: List<ScannedSensor>,
+    onDeviceClick: (ScannedSensor) -> Unit
 ) {
     Scaffold(
         modifier = Modifier.fillMaxSize(),
@@ -51,10 +49,8 @@ fun ListScreen(
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     items(devices.size) { index ->
-                        val (id, address) = devices[index]
                         DeviceItem(
-                            deviceID = id,
-                            address = address,
+                            sensor = devices[index],
                             color = if (index % 2 == 0) Color(33f, 33f, 33f, .33f) else Color.Unspecified,
                             onClick = onDeviceClick
                         )
@@ -67,10 +63,9 @@ fun ListScreen(
 
 @Composable
 private fun DeviceItem(
-    deviceID: DeviceID,
-    address: BluetoothMacAddress,
+    sensor: ScannedSensor,
     color: Color,
-    onClick: (DeviceID, BluetoothMacAddress) -> Unit
+    onClick: (ScannedSensor) -> Unit
 ) {
     Surface(
         modifier = Modifier
@@ -83,11 +78,13 @@ private fun DeviceItem(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 8.dp)
-                .clickable(onClick = { onClick(deviceID, address) }),
+                .clickable(onClick = { onClick(sensor) }),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween
         ) {
-            Text(text = address.withColons)
+            Text(text = sensor.address.withColons)
+
+            Text(text = if (sensor.isLegacy) "legacy" else "")
         }
     }
 }
