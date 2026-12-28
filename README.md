@@ -29,7 +29,7 @@ commonMain.dependencies {
 }
 ```
 
-On iOS the library is used from Kotlin Multiplatform code. Version 3.0.0 has no Swift package: the last version available through Swift Package Manager is 2.4.0.
+On iOS the library is used from Kotlin Multiplatform code.
 
 ### Android permissions
 
@@ -104,7 +104,6 @@ scanJob.cancelAndJoin()
 - **Check a measurement before you use its value.** The value means something only when `Measurement.isValid` is `true`; otherwise `Measurement.status` says what is wrong.
 - **Only one scan can run at a time.** A second one fails with `BluetoothScanException`. Stop the first with `cancelAndJoin()`, as a plain `cancel()` returns before the scan has stopped.
 - **Encrypted sensors need a key.** Pass it in the `encryptionKeys` or `defaultEncryptionKeys` parameter of `scanner()`. Without a valid key, the encrypted fields, such as `measurements`, are `null`, and `Sensor.encryptionStatus` says why.
-- **On iOS, sensors with software older than 6.0** are found only if you pass their MAC addresses in the `legacyDevices` parameter of `scanner()`.
 
 ## Connecting to a device
 
@@ -175,7 +174,7 @@ If you catch `Exception` or use `runCatching` around the library's calls, rethro
 
 ## Logging
 
-Set a log listener before the first use of the library. `AndroidLogger` and `NSLogger` (iOS) print to the platform log:
+Logging is off by default. To see what the library does, set a log listener. `AndroidLogger` and `NSLogger` (iOS) print to the platform log:
 
 ```kotlin
 EfentoBluetooth.logListener = AndroidLogger()
